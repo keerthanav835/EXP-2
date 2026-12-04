@@ -83,13 +83,12 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 <img width="1271" height="1469" alt="BEE ex 2 2 graph" src="https://github.com/user-attachments/assets/213cb724-4a8a-476d-9f79-ff553b7fbb3f" />
 ## calculation
 ## open circuit characteristics
+<img width="721" height="636" alt="Screenshot 2026-12-04 173246" src="https://github.com/user-attachments/assets/18d8fb23-f70d-4f5d-8c66-d3da2deb8e2f" />
 
-  <img width="1898" height="859" alt="Screenshot 2026-10-13 134655" src="https://github.com/user-attachments/assets/8b5c9de5-2037-45f0-942b-8e30669a21ea" />
-   <img width="1892" height="407" alt="Screenshot 2026-10-13 134734" src="https://github.com/user-attachments/assets/446ecc2b-c65d-4cfb-b0c5-e4118921c708" />
 ## load characteristics
 
-<img width="1897" height="898" alt="Screenshot 2026-10-13 133758" src="https://github.com/user-attachments/assets/29bbeabe-fa72-4532-9918-16aa8bccb308" />
-<img width="1880" height="618" alt="Screenshot 2026-10-13 133836" src="https://github.com/user-attachments/assets/ddf875e0-21d3-405f-9941-552ddf620312" />
+<img width="946" height="750" alt="WhatsApp Image 2026-12-04 at 5 33 32 PM" src="https://github.com/user-attachments/assets/d148b343-5772-420b-b500-09dd4ce95a99" />
+
 
 
 ## RESULT
